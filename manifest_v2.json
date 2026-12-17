@@ -1,0 +1,41 @@
+{
+  "item": {
+    "id": "979888888888",
+    "restype": "watchface",
+    "name": "环间冲浪",
+    "description": "1这是一款移植edgesurf的小游戏,采用lua表盘形式安装\n2游戏包括三种模式：无尽模式，玩家需要尽可能远地冲浪，同时避开障碍物和海妖；计时赛模式（Time Trial），玩家需要尽快到达赛道终点，途中收集硬币可以缩短时间；之字形模式（Zig Zag），玩家需要连续穿过尽可能多的大门，如果错过一扇门，连胜纪录会重置，但仍可继续游玩，直到生命耗尽。",
+    "preview": [
+      "media/preview_disc.png",
+      "media/preview_menu.png",
+      "media/preview_game.png"
+    ],
+    "icon": "media/7CAEB5BDA82B983FB103F725C72E8FDA.png",
+    "cover": "media/页面 1.png",
+    "author": [
+      {
+        "name": "bandbbs_1268268",
+        "bindABAccount": true
+      }
+    ]
+  },
+  "links": [
+    {
+      "title": "无偿赞助(感谢您的支持!)",
+      "url": "https://ifdian.net/item/c666c014af4c11f194615254001e7c00",
+      "icon": "globe-simple"
+    }
+  ],
+  "downloads": {
+    "xmb10p": {
+      "version": "0.0.0",
+      "file_name": "downloads/edge_surf.face",
+      "versionCode": 0
+    },
+    "xmb9p": {
+      "version": "0.0.0",
+      "file_name": "downloads/edge_surf.face",
+      "versionCode": 0
+    }
+  },
+  "ext": {}
+}
